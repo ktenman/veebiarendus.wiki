@@ -1,0 +1,1 @@
+[Giti installeerimine serverisse](https://github.com/ktenman/veebiarendus/wiki/0.-install-git)
