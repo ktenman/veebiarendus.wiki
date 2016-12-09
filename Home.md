@@ -1,1 +1,1 @@
-Welcome to the veebiarendus wiki!
+[Giti installeerimine serverisse](https://github.com/ktenman/veebiarendus/wiki/0.-install-git)
