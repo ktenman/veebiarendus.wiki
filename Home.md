@@ -1,4 +1,4 @@
-1. [Giti installeerimine serverisse](https://github.com/ktenman/veebiarendus/wiki/0.-install-git)
+1. [Giti paigaldamine serverisse](https://github.com/ktenman/veebiarendus/wiki/0.-install-git)
 2. [Serveri ülesseadmine, WordPress, kujundus](https://github.com/ktenman/veebiarendus/wiki/0.-Serveri-%C3%BClesseadmine,-WordPress,-kujundus)
 3. [Saidikaart](https://github.com/ktenman/veebiarendus/wiki/1.-Saidikaart)
 4. [Automaatne varundusskript](https://github.com/ktenman/veebiarendus/wiki/2.-Automaatne-varundusskript)
